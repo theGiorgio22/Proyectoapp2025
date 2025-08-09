@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="btn01">
+       <item name="backgroundTint">#3660EB</item>
+        <item name="android:textSize">10pt</item>
+    </style>
+</resources>

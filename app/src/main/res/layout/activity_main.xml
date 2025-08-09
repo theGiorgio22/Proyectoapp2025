@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parentet"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:layout_editor_absoluteX="66dp"
+            tools:layout_editor_absoluteY="0dp">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                app:srcCompat="@drawable/atras"
+                android:layout_marginTop="30dp"
+                />
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="180dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                app:srcCompat="@drawable/movil" />
+
+            <TextView
+                android:id="@+id/encabezado1"
+                style="@style/titulo01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/encabezado1" />
+
+            <EditText
+                android:id="@+id/Nombre"
+                style="@style/interno01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/estilo01"
+                android:ems="10"
+                android:inputType="text"
+                android:drawableStart="@drawable/usuario"
+                android:drawablePadding="8dp"
+                android:text="@string/nombre" />
+
+            <EditText
+                android:id="@+id/Numero"
+                style="@style/interno01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/estilo01"
+                android:ems="10"
+                android:inputType="text"
+                android:drawableStart="@drawable/celular"
+                android:drawablePadding="8dp"
+                android:text="@string/numero" />
+
+            <EditText
+                android:id="@+id/Correo"
+                style="@style/interno01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/estilo01"
+                android:ems="10"
+                android:inputType="text"
+                android:drawableStart="@drawable/correo"
+                android:drawablePadding="8dp"
+                android:text="@string/correo" />
+
+            <EditText
+                android:id="@+id/Clave"
+                style="@style/interno01"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/estilo01"
+                android:ems="10"
+                android:inputType="text"
+                android:drawableStart="@drawable/candado"
+                android:drawablePadding="8dp"
+                android:text="@string/clave" />
+
+            <CheckBox
+                android:id="@+id/PiePag"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="@string/piePag"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="380dp"
+                android:layout_height="60dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="50dp"
+                android:layout_marginBottom="30dp"
+                style="@style/btn01"
+                android:text="@string/btnNext" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <TextView
+                    android:id="@+id/PiePag2"
+                    android:layout_width="190dp"
+                    android:fontFamily="@font/century_gothic"
+                    android:layout_height="wrap_content"
+                    android:text="@string/piePag2" />
+
+                <TextView
+                    android:id="@+id/Link1"
+                    android:layout_width="70dp"
+                    android:fontFamily="@font/century_gothic_bold"
+                    android:layout_height="wrap_content"
+                    android:textColor="#048000"
+                    android:text="@string/link1" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

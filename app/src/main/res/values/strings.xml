@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">TrabajoGrupal01</string>
+    <!--Pagina de Registro -->
+    <string name="encabezado1">Sign Up</string>
+    <string name="nombre">Full name</string>
+    <string name="numero">Phone number</string>
+    <string name="correo">Email</string>
+    <string name="clave">Password</string>
+    <string name="piePag">By continuing you accept our Privacy Policy and Term of use</string>
+    <string name="btnNext">Next</string>
+    <string name="piePag2">Already have an acoount?</string>
+    <string name="link1">Log in</string>
+    <!--Login-->
+    <string name="tv1">Welcome Back</string>
+    <string name="correoLogin">Email</string>
+    <string name="claveLogin">Password</string>
+    <string name="sonso">Forgot password?</string>
+    <string name="btnLogin">Login</string>
+    <string name="piePagLogin">Don\'t have an account yet?</string>
+    <string name="nuevoLogin">Register</string>
+    <!-- Verificación -->
+    <string name="tv2">Verification</string>
+    <string name="correoVerificar">Enter your email</string>
+    <string name="btnVeri">Send</string>
+    <!-- Reseteo -->
+    <string name="tv3">Reset Password</string>
+    <string name="claveReseteo">Password</string>
+    <string name="claveConfir">Confirm Password</string>
+    <string name="seguir">Continue</string>
+</resources>
